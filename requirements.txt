@@ -1,0 +1,11 @@
+# Lower bounds only. A current Google Colab runtime already satisfies all of them except pycocotools,
+# which the first code cell installs when it is missing. The exact versions of a run are written to
+# evidence/environment.json by the notebook.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+pillow>=10.0
+pycocotools>=2.0.7
+ipython>=7.34
